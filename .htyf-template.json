@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/htyf-mp-community/htyf-cli",
+  "commit": "8c6fc84077470bee05af97d6cf04682a0977c210",
+  "template": "packages/cli/_apps_temp_",
+  "verifiedDate": "2026-11-03",
+  "scope": "Existing HTYF mini-app dependencies and webpack configuration; preserve business code and native entry.",
+  "templateFiles": {
+    "package.json": "4a946f6aaf2779b349b602561aecb694072ee4e2fa83d5ab7aa026ffe1c249ba",
+    "webpack.config.mjs": "7dd3e287e3ac5be40b2a815e4f56bd6fd5d3d9e1d93eca68d4869a8ec1888571",
+    "babel.config.js": "131cc0d4a409bbbf31a8cf9ca36f354e453af67a71d1ab13506cda5db4dc23a6",
+    "tsconfig.json": "57fa1f10b00dcd03dae0dbcdd9ed48b181ce524f39d95da0263ed8e81d6a8dd4"
+  },
+  "cli": "0.7.14",
+  "jsSdk": "0.2.28",
+  "reactNative": "0.88.1",
+  "backup": ".htyf/template-updates/2026-11-03-8c6fc84/before",
+  "completedDate": "2026-11-04",
+  "compatibilityAdjustments": {
+    "@callstack/repack": "5.4.2 (template has 5.4.0, plugins require ^5.4.2)",
+    "webpack.resolve": "enablePackageExports=true for React Native 0.88 internal entry points",
+    "cross-env": "10.1.0, required by the CLI build command"
+  },
+  "verification": {
+    "iosBuild": "passed with 1 Reanimated dynamic-require warning",
+    "androidBuild": "passed with 1 Reanimated dynamic-require warning",
+    "archives": {
+      "ios": "c12981610fe8902ad58bb46daf0953cf4af63c4bf25b53a273beeccf1ad28a41",
+      "android": "823841b2068bd1bb1bcddce19c7bcebb225d72e8c682c6f7987da8063b6d165e"
+    },
+    "sourcePreserved": true,
+    "typecheck": "failed; see docs/htyf-template-update.md",
+    "qrPayload": "decoded and matched final app.json and README share link",
+    "hostDevice": "pending",
+    "published": false
+  }
+}

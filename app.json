@@ -1,0 +1,15 @@
+{
+  "name": "apps",
+  "displayName": "apps",
+  "htyf": {
+    "type": "app",
+    "entry": "./src/index.tsx",
+    "version": "1.0.26",
+    "name": "动漫基地",
+    "appid": "plugin_animation",
+    "rotate": "portrait",
+    "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_animation/latest/app.json",
+    "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_animation/latest/dist.dgz",
+    "projectname": "动漫基地"
+  }
+}

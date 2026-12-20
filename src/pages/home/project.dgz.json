@@ -1,0 +1,8 @@
+{
+  "type": "app",
+  "name": "动漫基地",
+  "projectname": "动漫基地",
+  "appid": "animation_996",
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/animation_996/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/animation_996/dist.dgz"
+}
